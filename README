@@ -1,0 +1,15 @@
+Comment faire fonctionner le site
+
+- Installer apache et l'exécuter
+
+- Installer mysql et l'exécuter
+
+- Extraire le fichier Poketrafic.zip dans le fichier /opt/lampp/htdocs
+
+- Lancer phpMyAdmin puis importer le fichier Poketrafic.sql
+
+- Démarrer la navigation via http://localhost/accueil.php
+
+
+Identifiant administrateur : Pokémarket
+Mot de passe : j'adoreIO2

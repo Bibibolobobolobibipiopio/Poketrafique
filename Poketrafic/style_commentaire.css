@@ -1,0 +1,38 @@
+.titre{
+    font-family: 'PixelOperator', monospace; 
+    text-align: center; /* Centre le texte horizontalement */
+    border: 1px solid beige; /* Ajoute une bordure */
+    padding: 10px; /* Ajoute de l'espace à l'intérieur de la bordure */
+    border-radius: 10px;
+    background-color: beige;
+}
+
+.formulaire {
+    background-color: beige; /* Couleur de fond beige */
+    border-radius: 10px; /* Coins arrondis */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2); /* Ombre */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* Aligne les éléments sur la gauche */
+    width: 100%; /* Largeur du formulaire sur toute la page */
+    padding: 20px; /* Ajoute de l'espace intérieur */
+    box-sizing: border-box; /* Inclut les bordures et le padding dans la largeur totale */
+    margin: 0 auto; /* Centre le formulaire horizontalement */
+}
+
+
+
+/* Style pour le bouton */
+input[type="submit"] {
+    background-color: green; /* Couleur verte pour le fond du bouton */
+    color: white; /* Couleur blanche pour le texte du bouton */
+    padding: 10px 20px; /* Ajouter un peu de rembourrage pour améliorer l'apparence */
+    border: none; /* Supprimer la bordure du bouton */
+    border-radius: 5px; /* Arrondir les coins du bouton */
+    cursor: pointer; /* Définir le curseur de la souris en pointeur pour indiquer l'interactivité */
+}
+
+/* Style pour le bouton au survol */
+input[type="submit"]:hover {
+    background-color: darkgreen; /* Couleur verte plus foncée au survol */
+}

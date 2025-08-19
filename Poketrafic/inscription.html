@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription</title>
+    <link rel="stylesheet" href="style_connexion.css">
+</head>
+<body>
+    <h2>Inscription</h2>
+    <form action="traitement_inscription.php" method="POST" onsubmit="return validerFormulaire()">
+        <label for="nom">Nom :</label>
+        <input type="text" id="nom" name="nom" required><span class="erreur" id="erreur_nom"></span><br>
+        <label for="email">Email :</label>
+        <input type="email" id="email" name="email" required><span class="erreur" id="erreur_email"></span><br>
+        <label for="date_de_naissance">Date de naissance :</label>
+        <input type="date" id="date_de_naissance" name="date_de_naissance" required><br> 
+        <label for="mot_de_passe">Mot de passe :</label>
+        <input type="password" id="mot_de_passe" name="mot_de_passe" required><br>
+        <input type="submit" value="S'inscrire">
+    </form>
+
+    <script>
+       
+        function validerNom(nom) { 
+            var r = /^[a-zA-Z0-9-]+$/;
+            return r.test(nom);
+        }
+
+
+        function validerEmail(email) {
+            var r = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            return r.test(email);
+        }
+
+     
+        function validerFormulaire() {
+            var nomInput = document.getElementById('nom');
+            var erreurNom = document.getElementById('erreur_nom');
+            var nom = nomInput.value;
+
+            if (!validerNom(nom)) {
+                erreurNom.textContent = 'Nom invalide. Seuls les caractères alphanumériques et le tiret sont autorisés.';
+                erreurNom.style.display = 'inline'; // afficher le message d'erreur
+                return false;
+            } else {
+                erreurNom.textContent = ''; // effacer le message d'erreur
+            }
+
+            var emailInput = document.getElementById('email');
+            var erreurEmail = document.getElementById('erreur_email');
+            var email = emailInput.value;
+
+            if (!validerEmail(email)) {
+                erreurEmail.textContent = 'Adresse e-mail invalide.';
+                erreurEmail.style.display = 'inline'; // afficher le message d'erreur
+                return false;
+            } else {
+                erreurEmail.textContent = ''; // effacer le message d'erreur
+            }
+
+            return true; // le formulaire est valide
+        }
+
+        // ajoue d'événements pour la saisie du nom et de l'adresse e-mail
+        document.getElementById('nom').addEventListener('input', function() {
+            validerFormulaire(); 
+        });
+
+        document.getElementById('email').addEventListener('input', function() {
+            validerFormulaire(); 
+        });
+    </script>
+</body>
+</html>
+
+

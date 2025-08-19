@@ -1,0 +1,52 @@
+body {
+    font-family: 'PixelOperator', monospace;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.article {
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.produit {
+    border: 1px solid #000000;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color:rgb(207, 73, 73);
+    border-radius: 10px;
+    width: 1000px;
+}
+
+.label-quantite {
+    font-size: 14px; 
+    color: rgb(49, 49, 49);
+}
+
+.article h3 {
+    margin-top: 0;
+}
+
+.article p {
+    margin-bottom: 5px;
+}
+
+form {
+    margin-top: 10px;
+}
+
+.commander-bouton{
+    background-color: yellow;
+    border-radius: 5px;
+}

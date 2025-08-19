@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion</title>
+    <link rel="stylesheet" href="style_connexion.css">
+</head>
+<body>
+    <h2>Connexion</h2>
+    <!-- Ajout d'un élément pour afficher le message d'erreur -->
+    <div id="messageErreur" class="erreur"></div>
+    <form action="traitement_connexion.php" method="POST" onsubmit="return validerFormulaire()">
+        <label for="nom">Nom :</label>
+        <input type="text" id="nom" name="nom" required><br>
+        <label for="mot_de_passe">Mot de passe :</label>
+        <input type="password" id="mot_de_passe" name="mot_de_passe" required><br>
+        <input type="submit" value="Se connecter">
+    </form>
+    
+    <!-- Ajout d'un lien vers la page Mot_de_passe_oublié.php -->
+    <a href="Mot_de_passe_oublié.php">Mot de passe oublié ?</a>
+
+    <script>
+        // Récupération de la variable erreur si elle est définie dans l'URL
+        const params = new URLSearchParams(window.location.search);
+        const erreur = params.get('erreur');
+        
+        // Affichage du message d'erreur s'il est défini
+        if (erreur) {
+            document.getElementById('messageErreur').textContent = erreur;
+        }
+    </script>
+</body>
+</html>

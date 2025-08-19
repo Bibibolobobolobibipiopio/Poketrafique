@@ -1,0 +1,168 @@
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: rgb(29, 29, 29);
+}
+body{
+    background-color: black;
+}
+
+
+label {
+    color: rgb(202, 98, 98); /* Couleur du texte blanc */
+    font-family:  "Mandali", Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+form {
+    display: flex;
+    align-items: flex-start; /* Aligner les éléments en haut */
+    flex-direction: column; /* Afficher les éléments en colonne */
+    background-image: url('image/menu/noctunoir1.png'), linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)); /* Spécifier l'image et le filtre */
+    background-size: cover; /* Étirer l'image pour couvrir toute la zone */
+    background-blend-mode: overlay; /* Mélanger l'image et le filtre */
+    padding: 20px; /* Ajout de marge intérieure */
+    border-radius: 5px; /* Coins arrondis */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Légère ombre */
+}
+
+header form input[type="text"] {
+    display: block; /* Afficher chaque label sur une ligne */
+    margin-bottom: 10px; /* Ajout d'espace en bas de chaque label */
+}
+
+
+form input[type="text"] {
+    flex-grow: 1; /*pour prendre tout l'espace dispo*/
+    padding: 10px; 
+    border-radius: 5px; /*arrondir les bords*/
+    border: 1px solid #ccc;;
+    color: #000000;
+    font-size: 16px;
+    font-family: 'PixelOperator', monospace; 
+    height: 20px;
+    width: 1000px;
+}
+form label {
+    display: block; /* Afficher chaque label sur une ligne */
+    margin-bottom: 10px; /* Ajout d'espace en bas de chaque label */
+}
+
+form input[type="nom"],
+form input[type="password"] {
+    width: 100%; /* Largeur pleine pour les champs de saisie */
+    padding: 10px; /* Ajout de rembourrage */
+    border-radius: 5px; /* Coins arrondis */
+    border: 1px solid #fff; /* Bordure grise */
+    margin-bottom: 10px; /* Ajout d'espace en bas de chaque champ */
+}
+
+form input[type="submit"] {
+    width: 100%; /* Largeur pleine pour le bouton de soumission */
+    padding: 10px; /* Ajout de rembourrage */
+    border: none; /* Suppression de la bordure */
+    background-color: rgb(218, 65, 54); /* Couleur de fond rouge */
+    color: #fff; /* Couleur du texte blanc */
+    border-radius: 5px; /* Coins arrondis */
+    cursor: pointer; /* Curseur pointeur */
+    font-family:  "Mandali", Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+form input[type="submit"]:hover {
+    background-color: rgb(139, 27, 19); /* Couleur de fond rouge foncé au survol */
+}
+
+form button {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+
+
+.legende {
+    display: inline-block; /* aligner légende et image */
+    vertical-align: top; 
+    width: 200px; 
+    font-size: 16px;
+    color: black;
+    font-family: 'PixelOperator', monospace;
+    white-space: nowrap; /*pour empêcher le texte d'aller à la ligne*/
+}
+
+/*en-tête 2*/
+.categories {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: wheat;
+    padding: 10px 20px;
+    color: black;
+    font-family: 'PixelOperator', monospace;
+}
+
+.tout select {
+    width: 200px; 
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-family: 'PixelOperator', monospace;
+}
+
+.produits_phares {
+    flex-grow: 1; /* prendre tout l'espace dispo */
+    display: flex;
+    justify-content: center; /* ventrer horizontalement */
+    align-items: center; /* centrer verticalement*/
+}
+
+.produits_phares ul {
+    list-style-type: none; /*supprimer puces liste*/
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.produits_phares li {
+    margin-right: 200px; /* espace entre les élements */
+}
+
+.produits_phares a{
+    font-weight: bold;
+    text-decoration: none; /*texte pas souligné */
+    color: black;
+}
+
+/*corps du site*/
+#meilleures_ventes{
+    color: darkblue;
+    font-family: 'Arcade Classic', sans-serif;
+    background-color: rgb(213, 225, 233);
+    padding: 20px; /* Espace intérieur */
+    border-radius: 10px; 
+    margin: 20px auto; /* Marge autour du rectangle (centré horizontalement) */
+    max-width: 300px; /* Largeur maximale du rectangle */
+}
+
+#nouveautes{
+    color: darkblue;
+    font-family: 'Arcade Classic', sans-serif;
+    background-color: rgb(213, 225, 233);
+    padding: 20px; /* Espace intérieur */
+    border-radius: 10px; 
+    margin: 20px auto; /* Marge autour du rectangle (centré horizontalement) */
+    max-width: 300px; /* Largeur maximale du rectangle */
+}
+
+#produits_regionaux{
+    color: darkblue;
+    font-family: 'Arcade Classic', sans-serif;
+    background-color: rgb(213, 225, 233);
+    padding: 20px; /* Espace intérieur */
+    border-radius: 10px; 
+    margin: 20px auto; /* Marge autour du rectangle (centré horizontalement) */
+    max-width: 300px; /* Largeur maximale du rectangle */
+}

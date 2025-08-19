@@ -1,0 +1,50 @@
+/* Styles pour le formulaire de signalement */
+.signalement {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    max-width: 1500px; 
+    width: 100%; /* S'assurer que le formulaire reste centré */
+}
+
+.signalement label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold; 
+}
+
+.signalement input[type="text"],
+.signalement textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+
+}
+
+.signalement select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.signalement input[type="submit"] {
+    background: #c51414;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.signalement input[type="submit"]:hover {
+    background: #850b0b;
+}

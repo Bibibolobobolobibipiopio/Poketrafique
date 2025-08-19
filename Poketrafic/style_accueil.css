@@ -1,0 +1,118 @@
+/*en-tête*/
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: antiquewhite;
+}
+
+form {
+    display: flex;
+    align-items: center;
+}
+
+form input[type="text"] {
+    flex-grow: 1; /*pour prendre tout l'espace dispo*/
+    padding: 10px; 
+    border-radius: 5px; /*arrondir les bords*/
+    border: 1px solid #ccc;
+    color: #ccc;
+    font-size: 16px;
+    font-family: 'PixelOperator', monospace; 
+    height: 20px;
+    width: 1000px;
+}
+
+form button {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+
+
+.legende {
+    display: inline-block; /* aligner légende et image */
+    vertical-align: top; 
+    width: 200px; 
+    font-size: 16px;
+    color: black;
+    font-family: 'PixelOperator', monospace;
+    white-space: nowrap; /*pour empêcher le texte d'aller à la ligne*/
+}
+
+
+/*en-tête 2*/
+.categories {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: wheat;
+    padding: 10px 20px;
+    color: black;
+    font-family: 'PixelOperator', monospace;
+}
+
+.tout select {
+    width: 200px; 
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-family: 'PixelOperator', monospace;
+}
+
+.produits_phares {
+    flex-grow: 1; /* prendre tout l'espace dispo */
+    display: flex;
+    justify-content: center; /* ventrer horizontalement */
+    align-items: center; /* centrer verticalement*/
+}
+
+.produits_phares ul {
+    list-style-type: none; /*supprimer puces liste*/
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.produits_phares li {
+    margin-right: 200px; /* espace entre les élements */
+}
+
+.produits_phares a{
+    font-weight: bold;
+    text-decoration: none; /*texte pas souligné */
+    color: black;
+}
+
+/*corps du site*/
+#meilleures_ventes{
+    color: darkblue;
+    font-family: 'Arcade Classic', sans-serif;
+    background-color: rgb(213, 225, 233);
+    padding: 20px; /* Espace intérieur */
+    border-radius: 10px; 
+    margin: 20px auto; /* Marge autour du rectangle (centré horizontalement) */
+    max-width: 300px; /* Largeur maximale du rectangle */
+}
+
+#nouveautes{
+    color: darkblue;
+    font-family: 'Arcade Classic', sans-serif;
+    background-color: rgb(213, 225, 233);
+    padding: 20px; /* Espace intérieur */
+    border-radius: 10px; 
+    margin: 20px auto; /* Marge autour du rectangle (centré horizontalement) */
+    max-width: 300px; /* Largeur maximale du rectangle */
+}
+
+#produits_regionaux{
+    color: darkblue;
+    font-family: 'Arcade Classic', sans-serif;
+    background-color: rgb(213, 225, 233);
+    padding: 20px; /* Espace intérieur */
+    border-radius: 10px; 
+    margin: 20px auto; /* Marge autour du rectangle (centré horizontalement) */
+    max-width: 300px; /* Largeur maximale du rectangle */
+}

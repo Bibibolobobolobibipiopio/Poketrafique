@@ -1,0 +1,9 @@
+.message {
+    display: flex;
+    justify-content: center; /* Centrer horizontalement */
+    align-items: center; /* Centrer verticalement */
+    height: 100vh; /* Hauteur de la fenêtre visible */
+    margin: 0;
+    font-family: 'PixelOperator', monospace;
+    text-align: center; /* Centrer le texte horizontalement */
+}

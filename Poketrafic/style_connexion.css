@@ -1,0 +1,59 @@
+/* Réinitialisation des styles par défaut */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif; /* Police par défaut */
+    background-color: #f2f2f2; /* Couleur de fond */
+    padding: 20px; /* Ajout de marge intérieure */
+    font-family: Dyuthi, sans-serif;
+}
+
+h2 {
+    text-align: center; /* Centrer le titre */
+    margin-bottom: 20px; /* Ajouter de l'espace en bas du titre */
+    font-family: Dyuthi, sans-serif;
+}
+
+.erreur {
+    color: red; /* Couleur rouge pour les messages d'erreur */
+    font-style: italic; /* Style italique */
+}
+
+form {
+    background-color: #fff; /* Couleur de fond du formulaire */
+    padding: 20px; /* Ajout de marge intérieure */
+    border-radius: 5px; /* Coins arrondis */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Ombre légère */
+}
+
+form label {
+    display: block; /* Afficher chaque label sur une ligne */
+    margin-bottom: 10px; /* Ajout d'espace en bas de chaque label */
+}
+
+form input[type="text"],
+form input[type="password"] {
+    width: 100%; /* Largeur pleine pour les champs de saisie */
+    padding: 10px; /* Ajout de rembourrage */
+    border-radius: 5px; /* Coins arrondis */
+    border: 1px solid #ccc; /* Bordure grise */
+    margin-bottom: 10px; /* Ajout d'espace en bas de chaque champ */
+}
+
+form input[type="submit"] {
+    width: 100%; /* Largeur pleine pour le bouton de soumission */
+    padding: 10px; /* Ajout de rembourrage */
+    border: none; /* Suppression de la bordure */
+    background-color: #007bff; /* Couleur de fond bleue */
+    color: #fff; /* Couleur du texte blanc */
+    border-radius: 5px; /* Coins arrondis */
+    cursor: pointer; /* Curseur pointeur */
+}
+
+form input[type="submit"]:hover {
+    background-color: #0056b3; /* Couleur de fond bleu foncé au survol */
+}
